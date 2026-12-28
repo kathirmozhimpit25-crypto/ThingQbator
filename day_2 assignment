@@ -1,0 +1,45 @@
+# Day 2 – Install Approved Tools and Review Lab Safety Rules
+
+## Objective
+To install the required development tools and understand basic computer laboratory safety rules.
+
+## Activities Completed
+- Installed Visual Studio Code.
+- Installed Python.
+- Installed Git.
+- Opened Visual Studio Code.
+- Verified Python installation using the terminal.
+- Verified Git installation using the terminal.
+- Reviewed computer laboratory safety rules.
+
+## Tools Used
+1. Visual Studio Code
+2. Python
+3. Git
+
+## Verification
+- VS Code Installation: Successful
+- Python Installation: Successful
+- Git Installation: Successful
+
+## Lab Safety Rules
+- Keep the workspace clean.
+- Do not eat or drink near computers.
+- Handle computer equipment carefully.
+- Avoid touching electrical cables with wet hands.
+- Use approved software.
+- Never share passwords.
+- Save files regularly.
+- Shut down computers properly.
+
+## Learning Outcome
+Learned how to install and verify development tools and understood the importance of laboratory safety.
+
+## Evidence
+- VS Code screenshot.
+- Python version screenshot.
+- Git version screenshot.
+- Lab safety notes.
+
+## Conclusion
+Successfully completed the software installation and laboratory safety activities.
