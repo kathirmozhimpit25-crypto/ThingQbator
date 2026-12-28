@@ -1,0 +1,47 @@
+# Day 4 – Command Line and File Navigation
+
+## Objective
+To practise basic Windows Command Prompt commands and understand file navigation.
+
+## Activities Completed
+- Opened Windows Command Prompt.
+- Checked the current directory.
+- Listed files and folders.
+- Created new folders.
+- Navigated between folders.
+- Created text files.
+- Displayed file contents.
+- Renamed files.
+
+## Commands Practised
+
+1. cd – Check or change directory.
+2. dir – List files and folders.
+3. mkdir – Create a new folder.
+4. echo – Write text into a file.
+5. type – Display file contents.
+6. ren – Rename a file.
+7. cd .. – Move to the parent directory.
+
+## Practical Exercise
+- Created Day4_Project folder.
+- Created Documents folder.
+- Created Programs folder.
+- Created notes.txt file.
+- Displayed the text file contents.
+- Verified the folder structure using dir.
+
+## Learning Outcome
+Learned how to use Windows Command Prompt and perform basic file and folder navigation.
+
+## Reflection
+I understood how command-line instructions help manage files and folders efficiently. I also gained practical experience using Windows CMD.
+
+## Evidence
+- CMD command screenshots.
+- File creation screenshot.
+- Folder navigation screenshot.
+- Test results.
+
+## Conclusion
+Successfully completed the command-line and file navigation practice.
